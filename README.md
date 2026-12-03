@@ -1,61 +1,44 @@
 # Assignment Tracker
 
-A Java-based desktop application designed to help students organize and manage their academic assignments. The application provides a graphical user interface to manage assignment records and stores data using a MySQL database.
+A Java-based desktop application developed to help students organize and manage their academic assignments through an interactive graphical user interface.
 
 ## Features
 
-- **Add Assignments:** Add new assignments and their details.
-- **View Assignments:** Display stored assignment records.
-- **Update Assignments:** Modify existing assignment information.
-- **Delete Assignments:** Remove assignment records.
-- **Database Integration:** Store and retrieve assignment data using MySQL.
-- **Graphical User Interface:** User-friendly interface developed using Java Swing.
+- **Add Assignments:** Create assignment records with subject, title, description and dates.
+- **View Assignments:** Display all assignments in a structured table.
+- **Update Assignments:** Edit existing assignment details.
+- **Delete Assignments:** Remove assignments with confirmation.
+- **Search Assignments:** Search assignments by subject or title.
+- **Priority Management:** Categorize assignments as Low, Medium or High priority.
+- **Status Tracking:** Track assignments as Pending or Completed.
+- **Date Management:** Maintain assigned dates, deadlines and submission dates.
 
 ## Technologies Used
 
-- Java
-- Java Swing
-- JDBC (Java Database Connectivity)
+- Java 17
+- Java Swing (GUI)
+- JDBC
 - MySQL
-- Maven
-
-## Project Structure
-
-```text
-assignment-tracker/
-│
-├── pom.xml
-└── src/
-    └── main/
-        └── java/
-            └── com/assignmenttracker/
-                ├── Assignment.java
-                ├── AssignmentDAO.java
-                ├── AssignmentGUI.java
-                ├── DBConnection.java
-                └── Main.java
-```
-
-## Prerequisites
-
-- Java Development Kit (JDK)
-- MySQL Server
 - Apache Maven
 
-## Installation and Setup
+## Database
 
-1. Clone the repository:
+The application uses MySQL to store assignment records. The SQL database schema is available in the `database/` directory.
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/assignment-tracker.git
-   ```
+## Key Concepts Implemented
 
-2. Open the project in an IDE such as IntelliJ IDEA or VS Code.
+- Object-Oriented Programming
+- CRUD Operations
+- Database Connectivity
+- DAO (Data Access Object) Design Pattern
+- Event-Driven Programming
 
-3. Create the required MySQL database and table.
+## Setup and Execution
 
-4. Configure your database URL, username, and password in `DBConnection.java`.
-
+1. Clone the repository.
+2. Install JDK 17 or later and MySQL.
+3. Execute `database/schema.sql` in MySQL.
+4. Configure the database connection using the `DB_USER` and `DB_PASSWORD` environment variables.
 5. Build the project using Maven:
 
    ```bash
@@ -64,6 +47,6 @@ assignment-tracker/
 
 6. Run `Main.java` to launch the application.
 
-## Purpose
+## Author
 
-This project was developed to apply object-oriented programming concepts, Java
+Vanya Srivastava
